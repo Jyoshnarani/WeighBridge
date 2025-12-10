@@ -13,7 +13,7 @@ class IntroScreen extends StatefulWidget {
 
 class _IntroScreenState extends State<IntroScreen> {
   Timer? _timer;
-  static const int _loadingDurationSeconds = 30; // Define loading duration
+  static const int _loadingDurationSeconds = 10; // Define loading duration
 
   @override
   void initState() {
